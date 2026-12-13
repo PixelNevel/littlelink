@@ -102,6 +102,12 @@
   --button-border:1px solid #FFFFFF;
 }
 
+/* Bilibili */
+.button-bilibili {
+	--button-text:#FFFFFF;
+	--button-background:#00A1D6;
+}
+
 /* Bluesky */
 .button-bluesky {
 	--button-text:#FFFFFF;
@@ -165,6 +171,13 @@
 .button-discord {
 	--button-text:#ffffff;
 	--button-background:#5865F2;
+}
+
+/* Douyin */
+.button-douyin {
+	--button-text:#ffffff;
+	--button-background:#000000;
+	--button-border:1px solid #FFFFFF;
 }
 
 /* Dribbble */

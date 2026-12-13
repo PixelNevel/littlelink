@@ -115,6 +115,15 @@ body {
 footer {
 	margin:var(--spacing-xxl) 0;            /* 4rem (64px) top and bottom */
     font-size:var(--scale-0);
+	opacity:0.72;                            /* De-emphasize so it doesn't compete with buttons */
+}
+
+/* Footer links: underline only on hover to reduce visual noise */
+footer a {
+	text-decoration:none;
+}
+footer a:hover {
+	text-decoration:underline;
 }
 
 /* Responsive adjustments */
@@ -153,6 +162,7 @@ a:hover {
 	align-items:center;
 	justify-content:center;
 	width:18.75rem;             	/* 300px */
+	max-width:100%;                 /* Prevents overflow on screens narrower than 348px */
  	min-height:3rem;                /* 48px */
   	padding:0.75rem 1rem;         	/* 12px ; 16px */
   	font-size:1.125rem;           	/* 18px */
@@ -178,6 +188,14 @@ a:hover {
 	height:1.25rem;
 	margin-right:0.5rem;
 	flex-shrink:0;
+}
+
+/* Subtle icon feedback on button hover (respects reduced-motion via reset.css) */
+.button .icon {
+	transition:transform 0.2s ease;
+}
+.button:hover .icon {
+	transform:scale(1.08);
 }
 
 /* Avatar Modifiers
